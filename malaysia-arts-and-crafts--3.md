@@ -1,58 +1,3 @@
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:\Users\KING-P~1\AppData\Local\Temp\msohtmlclip1\01\clip.htm">
-<link rel=File-List
-href="file:///C:\Users\KING-P~1\AppData\Local\Temp\msohtmlclip1\01\clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
--->
-</style>
-</head>
-
-<body link=blue vlink=purple>
-
-
-
 <a   href="https://adcenter.conn.tw/email_location_track.php?eid=5593&role=mymall&to=http://tuzmo.com">https://adcenter.conn.tw/email_location_track.php?eid=5593&role=mymall&to=http://tuzmo.com</a>
 --
 <a   href="https://l-www.sitepal.com/affiliates/entry/?spdirect=1&affId=75895&promotionId=17691&link=http://tuzmo.com">https://l-www.sitepal.com/affiliates/entry/?spdirect=1&affId=75895&promotionId=17691&link=http://tuzmo.com</a>
@@ -555,8 +500,3 @@ td
 <a   href="https://hudsonltd.com/?URL=tuzmo.com">https://hudsonltd.com/?URL=tuzmo.com</a>
 <a   href="http://www.atari.org/links/frameit.cgi?footer=YES&back=https://tuzmo.com/">http://www.atari.org/links/frameit.cgi?footer=YES&back=https://tuzmo.com/</a>
 
-
-
-</body>
-
-</html>
